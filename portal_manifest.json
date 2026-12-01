@@ -2,9 +2,9 @@
   "product": "NFLPro GM Statistics Portal",
   "portal_version": "0.2-alpha3",
   "season": 1970,
-  "through_week": 6,
-  "published_at": "2026-11-24T09:35:51",
-  "source_snapshot_label": "WEEK06_POST",
+  "through_week": 7,
+  "published_at": "2026-11-30T23:09:03",
+  "source_snapshot_label": "WEEK07_POST",
   "publication_boundary": "READ_ONLY_APPROVED_REPORT_ARTIFACTS_ONLY",
   "excluded": [
     "ANNUAL working module",
@@ -15,12 +15,13 @@
     "NSM working database"
   ],
   "warnings": [
-    "Play-Log Analytics contains a documented source gap; affected team/player totals remain coverage-qualified and are never imputed."
+    "Play-Log Analytics contains a documented source gap; affected team/player totals remain coverage-qualified and are never imputed.",
+    "1 player(s) with published season statistics are not on a current 18-team roster; they remain searchable in Player Directory and are excluded from Team Directory team counts."
   ],
   "interactive_views": {
     "player_directory": "players.html",
     "team_directory": "teams.html",
-    "player_count": 687,
+    "player_count": 708,
     "team_count": 18,
     "source": "committed CURRENT_SEASON_PLAYER_STATS.csv (sanitized into static HTML)"
   },
@@ -29,46 +30,46 @@
       "id": "stand",
       "title": "Standings & Schedule",
       "group": "League Reports",
-      "report_week": 6,
+      "report_week": 7,
       "source_status": "COMPLETE",
       "raw_file": "raw/stand.html",
-      "sha256": "977d096c716a693701dd9a562e4f67d355192cba6d8e057e0518c9ab19075e97"
+      "sha256": "7787f12e8746c6cb84f4dbcbb4a01b482c5ee84bfddbad8e4a2e2b90685f2122"
     },
     {
       "id": "gamestat",
       "title": "Game Summaries",
       "group": "League Reports",
-      "report_week": 6,
+      "report_week": 7,
       "source_status": "COMPLETE",
       "raw_file": "raw/gamestat.html",
-      "sha256": "b814f0d38c880f0c3e3b917077dcf2cc1762ce71fbb0ce5549713ce46218fee5"
+      "sha256": "b2ba8edd64af9c78c363f63f9dc4fa0fce5a274a292a557de3f7d4180659347c"
     },
     {
       "id": "teamstat",
       "title": "Team Statistics",
       "group": "League Reports",
-      "report_week": 6,
+      "report_week": 7,
       "source_status": "COMPLETE",
       "raw_file": "raw/teamstat.html",
-      "sha256": "d3ab8d7d2661712fbccaef38f0a5a5c6a96251cfd6aabab28b1bfa0f19757a09"
+      "sha256": "2ff14a2cbb17dd84e7637ec391ed9e055a13d1282211c564f495ea0f9f18df5b"
     },
     {
       "id": "season",
       "title": "Season Leaders",
       "group": "League Reports",
-      "report_week": 6,
+      "report_week": 7,
       "source_status": "COMPLETE",
       "raw_file": "raw/season.html",
-      "sha256": "ce3957cc452845129923b39bc475cb8d008180df8c361d4154ea060d23e8d0e4"
+      "sha256": "c2003669e35972de7617f334b08c65ebdc156a40a913c3e0abee2aaf3e3aa786"
     },
     {
       "id": "career",
       "title": "Career Leaders",
       "group": "History & Records",
-      "report_week": 6,
+      "report_week": 7,
       "source_status": "COMPLETE",
       "raw_file": "raw/career.html",
-      "sha256": "02cd7e3aa1972ec4d00ffbd355ceec971af38f554a0dad3d122466afcdab254c"
+      "sha256": "6043ded44fd37a8c310068b3fc2f2246d419d06ac4ab342e2479ee95b76906ad"
     },
     {
       "id": "records",
@@ -92,37 +93,37 @@
       "id": "weekly_awards",
       "title": "Weekly Awards",
       "group": "Weekly Recognition",
-      "report_week": 6,
+      "report_week": 7,
       "source_status": "COMPLETE",
       "raw_file": "raw/weekly_awards.html",
-      "sha256": "ffdbeb6c5cfbb9c9aa6580efd5247187dbd714e1f56db81c9e1b9c75899be384"
+      "sha256": "4dab037e5f64b89ce30025e354cb612af3b7e5b8c49db766d3bf1bd0a4120c68"
     },
     {
       "id": "playlog_pd",
       "title": "Passes Defended",
       "group": "NSM Analytics",
-      "report_week": 6,
+      "report_week": 7,
       "source_status": "PARTIAL",
       "raw_file": "raw/playlog_pd.html",
-      "sha256": "5a6ffeefe51105886737117b1501a804979798b6bc4e13b7f0e697220956d3a9"
+      "sha256": "05f80a67ca74a269dc9d98c9d43c711de6dbe813e99cf1038dc2d52b55d65de0"
     },
     {
       "id": "playlog_penalties",
       "title": "Penalties",
       "group": "NSM Analytics",
-      "report_week": 6,
+      "report_week": 7,
       "source_status": "PARTIAL",
       "raw_file": "raw/playlog_penalties.html",
-      "sha256": "868bbe7ae14e2e9759c75226f0fbec1455b55aa38a4a28a26433305e72154def"
+      "sha256": "886c93d4cef02ff2219f3010853cbb2b8e29f1ef86c65955de27c1f233853ddc"
     },
     {
       "id": "playlog_coverage",
       "title": "Play-Log Coverage",
       "group": "NSM Analytics",
-      "report_week": 6,
+      "report_week": 7,
       "source_status": "PARTIAL",
       "raw_file": "raw/playlog_coverage.html",
-      "sha256": "5a4306a04e38e684f4e0a7d96b7f770a540dc7edd8fd85137cfdb0484513185f"
+      "sha256": "d5f1a7971965ba457d809ffc0c8f609de1314e23f359c5383f9644fba7733bbe"
     }
   ]
 }
