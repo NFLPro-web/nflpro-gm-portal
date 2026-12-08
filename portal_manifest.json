@@ -16,14 +16,15 @@
   ],
   "warnings": [
     "Play-Log Analytics contains a documented source gap; affected team/player totals remain coverage-qualified and are never imputed.",
-    "1 player(s) with published season statistics are not on a current 18-team roster; they remain searchable in Player Directory and are excluded from Team Directory team counts."
+    "6 player(s) with published season statistics are not on a current 18-team roster; they remain searchable in Player Directory and are excluded from Team Directory team counts."
   ],
   "interactive_views": {
     "player_directory": "players.html",
     "team_directory": "teams.html",
-    "player_count": 716,
+    "player_count": 741,
     "team_count": 18,
-    "source": "committed CURRENT_SEASON_PLAYER_STATS.csv (sanitized into static HTML)"
+    "source": "Committed native season snapshot and approved published identities; coverage-qualified regular-season PD by event team",
+    "league_statistics": "league_statistics.html"
   },
   "reports": [
     {
@@ -125,5 +126,7 @@
       "raw_file": "raw/playlog_coverage.html",
       "sha256": "7e63638033bf14d952edef075823ef53377aa98b11585dd52e06ed713be21205"
     }
-  ]
+  ],
+  "league_statistics_version": "0.1.3",
+  "league_statistics_categories": 19
 }
