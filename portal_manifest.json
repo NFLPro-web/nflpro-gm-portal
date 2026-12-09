@@ -3,7 +3,7 @@
   "portal_version": "0.2-alpha3",
   "season": 1970,
   "through_week": 8,
-  "published_at": "2026-12-08T07:16:18",
+  "published_at": "2026-12-09T14:13:35",
   "source_snapshot_label": "WEEK08_POST",
   "publication_boundary": "READ_ONLY_APPROVED_REPORT_ARTIFACTS_ONLY",
   "excluded": [
@@ -43,7 +43,7 @@
       "report_week": 8,
       "source_status": "COMPLETE",
       "raw_file": "raw/gamestat.html",
-      "sha256": "6eddb7e1de7b10888ce62a414e4f285cad4911ab229025c0c11acd7d814841e1"
+      "sha256": "a28fa8d7f04b584ed8fbc0ff7d9a3b1772cc6a82dbe495369a7d8c4e5a1deae4"
     },
     {
       "id": "teamstat",
@@ -76,10 +76,10 @@
       "id": "records",
       "title": "Record Book",
       "group": "History & Records",
-      "report_week": null,
+      "report_week": 8,
       "source_status": "COMPLETE",
       "raw_file": "raw/records.html",
-      "sha256": "124bf4aa9c5fbdf9654382c97f4edbcb71ba12e7f278c94a72374ea690a8cf9c"
+      "sha256": "f59ae784ec42d931de744a39552f2761f09b2eb3e0018651d51d91c7633a27fd"
     },
     {
       "id": "honours",

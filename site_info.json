@@ -2,8 +2,8 @@
   "product": "NFLPro GM Statistics Portal",
   "season": 1970,
   "through_week": 8,
-  "source_published_at": "2026-12-08T07:16:18",
-  "prepared_at": "2026-12-08T07:16:19",
+  "source_published_at": "2026-12-09T14:13:35",
+  "prepared_at": "2026-12-09T14:15:05",
   "deployment_target": "STATIC_WEB_HOSTING_GITHUB_PAGES_READY",
   "league_statistics_version": "0.1.3"
 }
